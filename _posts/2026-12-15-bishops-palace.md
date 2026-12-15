@@ -1,6 +1,6 @@
 ---
 layout: photo-post
-title: bishops palace
+title: bishop's palace
 description: jimstagram
 image: assets/images/jimsta/bishops-palace.JPG
 tags: [jimstagram]
