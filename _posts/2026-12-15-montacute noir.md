@@ -1,7 +1,7 @@
 ---
 layout: photo-post
-title: Montacute Noir
+title: montacute noir
 description: jimstagram
-image: assets/images/jimsta/Montacute Noir.JPG
+image: assets/images/jimsta/montacute noir.JPG
 tags: [jimstagram]
 ---
