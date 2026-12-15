@@ -1,7 +1,7 @@
 ---
 layout: photo-post
-title: Stourhead
+title: stourhead
 description: jimstagram
-image: assets/images/jimsta/Stourhead.JPG
+image: assets/images/jimsta/stourhead.JPG
 tags: [jimstagram]
 ---
