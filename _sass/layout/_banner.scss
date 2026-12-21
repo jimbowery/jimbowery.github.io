@@ -147,6 +147,21 @@
 						margin-left: 0;
 						margin-bottom: _size(element-margin);
 					}
+
+					> .actions {
+						li {
+							display: block;
+							padding: (_size(element-margin) * 0.5) 0 0 0;
+
+							&:first-child {
+								padding-top: 0;
+							}
+
+							> * {
+								margin-bottom: 0;
+							}
+						}
+					}
 				}
 			}
 
